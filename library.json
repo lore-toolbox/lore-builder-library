@@ -4,11 +4,13 @@
  "version": 1,
  "images": [
   {
-   "path": "Odile Marsh - Saltmere/Odile Marsh - Saltmere.png",
+   "path": "Saltmere - Odile Marsh/Saltmere - Odile Marsh.png",
    "id": "77addb69fe64f86327a06b2d2775785f1446d0f0",
    "key": "saltmere-demo-world/odile-marsh.yaml",
    "size": 421783,
    "thumbnail": "thumbnails/77addb69fe64f86327a06b2d2775785f1446d0f0.jpg",
+   "added": "2026-12-27T20:19:33Z",
+   "updated": "2026-12-27T20:19:33Z",
    "name": "Odile Marsh",
    "world": "Saltmere",
    "cards": 13,
