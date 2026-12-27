@@ -1,0 +1,20 @@
+{
+ "about": "The images of this library, for Lore Builder. It is made again each time an image is published.",
+ "format": "lore-builder-library",
+ "version": 1,
+ "images": [
+  {
+   "path": "Odile Marsh - Saltmere/Odile Marsh - Saltmere.png",
+   "id": "77addb69fe64f86327a06b2d2775785f1446d0f0",
+   "key": "saltmere-demo-world/odile-marsh.yaml",
+   "size": 421783,
+   "thumbnail": "thumbnails/77addb69fe64f86327a06b2d2775785f1446d0f0.jpg",
+   "name": "Odile Marsh",
+   "world": "Saltmere",
+   "cards": 13,
+   "hasTree": true,
+   "scenario": "User missed the last ferry and knocks at the lighthouse on a foggy evening.",
+   "demo": 1
+  }
+ ]
+}
