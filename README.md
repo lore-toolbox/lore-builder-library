@@ -1,8 +1,8 @@
 # Library
 
-Each image holds a bot, often with its world. Click one to open it.
+Each image holds a bot, often with its world. Click one to open it. The name of a world with a link opens its page.
 
-## Saltmere
+## [Saltmere](Saltmere)
 
 <table>
 <tr>
@@ -14,4 +14,4 @@ Each image holds a bot, often with its world. Click one to open it.
 
 To get them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**.
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. a14372c9ba6ce13f -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 6e1df466f6c15e07 -->

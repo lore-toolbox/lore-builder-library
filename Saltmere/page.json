@@ -1,0 +1,13 @@
+{
+ "about": "The page of a world, made by Lore Builder. It replaces the files that are listed here, unless you change them.",
+ "format": "lore-builder-page",
+ "version": 1,
+ "world": "saltmere-demo-world",
+ "name": "Saltmere",
+ "files": {
+  "README.md": "b64ac22e9d38656ef2a8c8a2a0d418b5388b414d",
+  "bram-tillery.png": "7b5d4f1ad23482fabd2c0abd366fea5aea6b572c",
+  "map-of-saltmere.jpg": "9f4738eb14b51989d3825380943e2f5592b7720a",
+  "odile-marsh.png": "9c6988da49b85cd25d1e4c599cee24dab73c834c"
+ }
+}
