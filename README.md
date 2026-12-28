@@ -7,6 +7,7 @@ Each image holds a bot, often with its world. Click one to open it. The name of 
 <table>
 <tr>
 <td align="center" valign="top" width="180"><a href="Brackenhold%20-%20Hobb%20Grindle"><img src="thumbnails/f6c59cb9103d9a9228983f55f087aa7989d424ec.jpg" alt="Hobb Grindle" width="160"></a><br><strong>Hobb Grindle</strong><br>16 cards<br><sub>🐉 Fantasy, 🔍 Mystery, ☕ Slice of life</sub></td>
+<td align="center" valign="top" width="180"><a href="Brackenhold%20-%20Sella%20Quickthorn"><img src="thumbnails/22357246a590c337c216d3a35f298464c94c2896.jpg" alt="Sella Quickthorn" width="160"></a><br><strong>Sella Quickthorn</strong><br>16 cards<br><sub>🐉 Fantasy, 🕯️ Slow burn, 🧭 Adventure, 😄 Comedy</sub></td>
 </tr>
 </table>
 
@@ -22,4 +23,4 @@ Each image holds a bot, often with its world. Click one to open it. The name of 
 
 To get them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**.
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. f62abd3f14ccf94f -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 6a058859c5dffa70 -->

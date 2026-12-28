@@ -23,6 +23,26 @@
    ]
   },
   {
+   "path": "Brackenhold - Sella Quickthorn/Brackenhold - Sella Quickthorn.png",
+   "id": "22357246a590c337c216d3a35f298464c94c2896",
+   "key": "brackenhold-demo-world/sella-quickthorn.yaml",
+   "size": 484051,
+   "thumbnail": "thumbnails/22357246a590c337c216d3a35f298464c94c2896.jpg",
+   "added": "2026-12-28T22:48:44Z",
+   "updated": "2026-12-28T22:48:44Z",
+   "name": "Sella Quickthorn",
+   "world": "Brackenhold",
+   "cards": 16,
+   "hasTree": true,
+   "scenario": "User hired a guide to cross the Old Wood, and meets her at the north gate of Brackenhold at dawn.",
+   "tags": [
+    "Fantasy",
+    "Slow burn",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
    "path": "Saltmere - Bram Tillery/Saltmere - Bram Tillery.png",
    "id": "653b2b81b2b4f3b8f9d884e99e965b3ba6b59708",
    "key": "saltmere-demo-world/bram-tillery.yaml",
