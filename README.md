@@ -7,11 +7,11 @@ Each image holds a bot, often with its world. Click one to open it.
 <table>
 <tr>
 <td align="center" valign="top" width="180"><a href="Saltmere%20-%20Bram%20Tillery"><img src="thumbnails/653b2b81b2b4f3b8f9d884e99e965b3ba6b59708.jpg" alt="Bram Tillery" width="160"></a><br><strong>Bram Tillery</strong><br>13 cards<br><sub>🧭 Adventure, ☕ Slice of life, 😄 Comedy</sub></td>
-<td align="center" valign="top" width="180"><a href="Saltmere%20-%20Ines%20Corran"><img src="thumbnails/4fe0daf7b9eefe0826d0426cc429cbf0cc953248.jpg" alt="Ines Corran" width="160"></a><br><strong>Ines Corran</strong><br>13 cards</td>
+<td align="center" valign="top" width="180"><a href="Saltmere%20-%20Ines%20Corran"><img src="thumbnails/0cff7c56a36115e281f003ed9dc6baf5f322cfb7.jpg" alt="Ines Corran" width="160"></a><br><strong>Ines Corran</strong><br>13 cards<br><sub>🔍 Mystery, 🕯️ Slow burn</sub></td>
 <td align="center" valign="top" width="180"><a href="Saltmere%20-%20Odile%20Marsh"><img src="thumbnails/77addb69fe64f86327a06b2d2775785f1446d0f0.jpg" alt="Odile Marsh" width="160"></a><br><strong>Odile Marsh</strong><br>13 cards</td>
 </tr>
 </table>
 
 To get them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**.
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. b785d90d2153bc9d -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 87f04d6c2e18a53c -->
