@@ -102,6 +102,11 @@
  ],
  "worlds": [
   {
+   "id": "brackenhold-demo-world",
+   "name": "Brackenhold",
+   "path": "Brackenhold"
+  },
+  {
    "id": "saltmere-demo-world",
    "name": "Saltmere",
    "path": "Saltmere"

@@ -2,7 +2,7 @@
 
 Each image holds a bot, often with its world. Click one to open it. The name of a world with a link opens its page.
 
-## Brackenhold
+## [Brackenhold](Brackenhold)
 
 <table>
 <tr>
@@ -23,4 +23,4 @@ Each image holds a bot, often with its world. Click one to open it. The name of 
 
 To get them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**.
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 6a058859c5dffa70 -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. b535874d67ce4dc5 -->

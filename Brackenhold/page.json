@@ -1,0 +1,13 @@
+{
+ "about": "The page of a world, made by Lore Builder. It replaces the files that are listed here, unless you change them.",
+ "format": "lore-builder-page",
+ "version": 1,
+ "world": "brackenhold-demo-world",
+ "name": "Brackenhold",
+ "files": {
+  "README.md": "4b7f3c38b19c460c27c25959aabd4a79ded6e423",
+  "hobb-grindle.png": "18d50a09ce6898397fcac8c244ba3ba8da01b54e",
+  "map-of-brackenhold.jpg": "022370ac5c253cab8b0afc2a4fea12c27b6ccd30",
+  "sella-quickthorn.png": "339e99d2cd9cd056233d9c8bc10e2cecd8180102"
+ }
+}
