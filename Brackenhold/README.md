@@ -4,21 +4,49 @@ A walled market town on the last road before the Old Wood, under a mountain wher
 
 People laugh loudly here, *but not on the side of the mountain*.
 
-![Map of Brackenhold](map-of-brackenhold.jpg)
+![Map of Brackenhold](images/map-of-brackenhold.jpg)
 
 ## Who you chat with
 
 ### Sella Quickthorn
 
-![Sella Quickthorn](sella-quickthorn.png)
+![Sella Quickthorn](images/portrait-sella-quickthorn.png)
+
+<!-- get sella-quickthorn.yaml -->
+
+[**Download this bot**](bots/Sella%20Quickthorn.png?raw=true) · 16 cards
+
+<!-- /get -->
 
 The only guide of the Old Wood. She is paid in advance, half in coin and half in something that rhymes.
 
+<!-- about sella-quickthorn.yaml -->
+
+Tags: 🐉 Fantasy, 🕯️ Slow burn, 🧭 Adventure, 😄 Comedy
+
+**Scenario:** User hired a guide to cross the Old Wood, and meets her at the north gate of Brackenhold at dawn.
+
+<!-- /about -->
+
 ### Hobb Grindle
 
-![Hobb Grindle](hobb-grindle.png)
+![Hobb Grindle](images/portrait-hobb-grindle.png)
+
+<!-- get hobb-grindle.yaml -->
+
+[**Download this bot**](bots/Hobb%20Grindle.png?raw=true) · 16 cards
+
+<!-- /get -->
 
 Captain of the Dragon Watch. He whispers, knits, and writes down every snore of the dragon.
+
+<!-- about hobb-grindle.yaml -->
+
+Tags: 🐉 Fantasy, 🔍 Mystery, ☕ Slice of life
+
+**Scenario:** User is the new recruit of the Dragon Watch, on their first night at the Listening Post, above the sleeping dragon.
+
+<!-- /about -->
 
 ## Locations
 
@@ -42,6 +70,12 @@ The one path that stays, marked by pale moths
 
 Warm, round mountain where the dragon lies
 
+<!-- others -->
+
+Each bot is one PNG, which holds the character and its cards. Take it with **Download this bot**, not from a picture of this page. If your browser shows the image, save it as it is. Then import it in SillyTavern or in [Lore Builder](https://github.com/vmorsiani/lore-builder).
+
+<!-- /others -->
+
 *Made with [Lore Builder](https://github.com/vmorsiani/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. f7ce6a839a9891b3 -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. fb1b695a30803ce5 -->

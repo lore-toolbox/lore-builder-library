@@ -4,7 +4,7 @@
  "version": 1,
  "images": [
   {
-   "path": "Brackenhold - Hobb Grindle/Brackenhold - Hobb Grindle.png",
+   "path": "Brackenhold/bots/Hobb Grindle.png",
    "id": "f6c59cb9103d9a9228983f55f087aa7989d424ec",
    "key": "brackenhold-demo-world/hobb-grindle.yaml",
    "size": 508195,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "path": "Brackenhold - Sella Quickthorn/Brackenhold - Sella Quickthorn.png",
+   "path": "Brackenhold/bots/Sella Quickthorn.png",
    "id": "22357246a590c337c216d3a35f298464c94c2896",
    "key": "brackenhold-demo-world/sella-quickthorn.yaml",
    "size": 484051,
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "path": "Saltmere - Bram Tillery/Saltmere - Bram Tillery.png",
+   "path": "Saltmere/bots/Bram Tillery.png",
    "id": "653b2b81b2b4f3b8f9d884e99e965b3ba6b59708",
    "key": "saltmere-demo-world/bram-tillery.yaml",
    "size": 417210,
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "path": "Saltmere - Ines Corran/Saltmere - Ines Corran.png",
+   "path": "Saltmere/bots/Ines Corran.png",
    "id": "0cff7c56a36115e281f003ed9dc6baf5f322cfb7",
    "key": "saltmere-demo-world/ines-corran.yaml",
    "size": 443246,
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "path": "Saltmere - Odile Marsh/Saltmere - Odile Marsh.png",
+   "path": "Saltmere/bots/Odile Marsh.png",
    "id": "c8b665b05972940d4f8ac566a3b90349a68f40f3",
    "key": "saltmere-demo-world/odile-marsh.yaml",
    "size": 422839,
