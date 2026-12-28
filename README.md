@@ -2,6 +2,14 @@
 
 Each image holds a bot, often with its world. Click one to open it. The name of a world with a link opens its page.
 
+## Brackenhold
+
+<table>
+<tr>
+<td align="center" valign="top" width="180"><a href="Brackenhold%20-%20Hobb%20Grindle"><img src="thumbnails/f6c59cb9103d9a9228983f55f087aa7989d424ec.jpg" alt="Hobb Grindle" width="160"></a><br><strong>Hobb Grindle</strong><br>16 cards<br><sub>🐉 Fantasy, 🔍 Mystery, ☕ Slice of life</sub></td>
+</tr>
+</table>
+
 ## [Saltmere](Saltmere)
 
 <table>
@@ -14,4 +22,4 @@ Each image holds a bot, often with its world. Click one to open it. The name of 
 
 To get them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**.
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 6e1df466f6c15e07 -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. f62abd3f14ccf94f -->

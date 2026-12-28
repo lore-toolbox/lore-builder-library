@@ -4,6 +4,25 @@
  "version": 1,
  "images": [
   {
+   "path": "Brackenhold - Hobb Grindle/Brackenhold - Hobb Grindle.png",
+   "id": "f6c59cb9103d9a9228983f55f087aa7989d424ec",
+   "key": "brackenhold-demo-world/hobb-grindle.yaml",
+   "size": 508195,
+   "thumbnail": "thumbnails/f6c59cb9103d9a9228983f55f087aa7989d424ec.jpg",
+   "added": "2026-12-28T22:48:32Z",
+   "updated": "2026-12-28T22:48:32Z",
+   "name": "Hobb Grindle",
+   "world": "Brackenhold",
+   "cards": 16,
+   "hasTree": true,
+   "scenario": "User is the new recruit of the Dragon Watch, on their first night at the Listening Post, above the sleeping dragon.",
+   "tags": [
+    "Fantasy",
+    "Mystery",
+    "Slice of life"
+   ]
+  },
+  {
    "path": "Saltmere - Bram Tillery/Saltmere - Bram Tillery.png",
    "id": "653b2b81b2b4f3b8f9d884e99e965b3ba6b59708",
    "key": "saltmere-demo-world/bram-tillery.yaml",
