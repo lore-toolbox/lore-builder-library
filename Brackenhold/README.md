@@ -24,6 +24,8 @@ The only guide of the Old Wood. She is paid in advance, half in coin and half in
 
 Tags: 🐉 Fantasy, 🕯️ Slow burn, 🧭 Adventure, 😄 Comedy
 
+Language: English
+
 **Scenario:** User hired a guide to cross the Old Wood, and meets her at the north gate of Brackenhold at dawn.
 
 <!-- /about -->
@@ -80,4 +82,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. be9d813abdf0569e -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 934436b48323b66f -->

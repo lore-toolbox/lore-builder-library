@@ -25,12 +25,12 @@
   },
   {
    "path": "Brackenhold/bots/Sella Quickthorn.png",
-   "id": "22357246a590c337c216d3a35f298464c94c2896",
+   "id": "c89c2e34ec4dc5d9c0950759227300458b17b69e",
    "key": "brackenhold-demo-world/sella-quickthorn.yaml",
-   "size": 484051,
-   "thumbnail": "thumbnails/22357246a590c337c216d3a35f298464c94c2896.jpg",
+   "size": 484071,
+   "thumbnail": "thumbnails/c89c2e34ec4dc5d9c0950759227300458b17b69e.jpg",
    "added": "2026-12-28T22:48:44Z",
-   "updated": "2026-12-28T22:48:44Z",
+   "updated": "2026-12-29T21:43:51Z",
    "name": "Sella Quickthorn",
    "world": "Brackenhold",
    "cards": 16,
@@ -41,7 +41,8 @@
     "Slow burn",
     "Adventure",
     "Comedy"
-   ]
+   ],
+   "language": "en"
   },
   {
    "path": "Saltmere/bots/Bram Tillery.png",
