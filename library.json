@@ -64,21 +64,22 @@
   },
   {
    "path": "Saltmere/bots/Ines Corran.png",
-   "id": "0cff7c56a36115e281f003ed9dc6baf5f322cfb7",
+   "id": "634653042f3bf16cf1a3e6b849599a69ae4472c8",
    "key": "saltmere-demo-world/ines-corran.yaml",
-   "size": 443246,
-   "thumbnail": "thumbnails/0cff7c56a36115e281f003ed9dc6baf5f322cfb7.jpg",
+   "size": 449570,
+   "thumbnail": "thumbnails/634653042f3bf16cf1a3e6b849599a69ae4472c8.jpg",
    "added": "2026-12-28T07:14:07Z",
-   "updated": "2026-12-28T22:48:00Z",
+   "updated": "2026-12-29T21:43:15Z",
    "name": "Ines Corran",
    "world": "Saltmere",
-   "cards": 13,
+   "cards": 15,
    "hasTree": true,
    "scenario": "User comes to the office of the Ferry Guild at closing time, to ask about a parcel that never arrived.",
    "tags": [
     "Mystery",
     "Slow burn"
-   ]
+   ],
+   "language": "en"
   },
   {
    "path": "Saltmere/bots/Odile Marsh.png",

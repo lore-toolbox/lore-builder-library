@@ -74,9 +74,11 @@ Walled garden of wind vanes and rain gauges
 
 ![Ines Corran](bots/Ines%20Corran.png)
 
-[**Download this bot**](bots/Ines%20Corran.png?raw=true) · 13 cards
+[**Download this bot**](bots/Ines%20Corran.png?raw=true) · 15 cards
 
 Tags: 🔍 Mystery, 🕯️ Slow burn
+
+Language: English
 
 **Scenario:** User comes to the office of the Ferry Guild at closing time, to ask about a parcel that never arrived.
 
@@ -86,4 +88,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 87a0f97de3d8b02f -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. b98250dc9df3c234 -->
