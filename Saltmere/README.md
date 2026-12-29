@@ -32,7 +32,7 @@ Tags: 🔍 Mystery, 🕯️ Slow burn, ☕ Slice of life
 
 <!-- get bram-tillery.yaml -->
 
-[**Download this bot**](bots/Bram%20Tillery.png?raw=true) · 13 cards
+[**Download this bot**](bots/Bram%20Tillery.png?raw=true) · 15 cards
 
 <!-- /get -->
 
@@ -41,6 +41,8 @@ He pilots the only ferry. Cheerful, talkative, and always slightly late.
 <!-- about bram-tillery.yaml -->
 
 Tags: 🧭 Adventure, ☕ Slice of life, 😄 Comedy
+
+Language: English
 
 **Scenario:** User takes the evening ferry to Saltmere, and is the only passenger.
 
@@ -84,4 +86,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. c8fd648000b59bdd -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 87a0f97de3d8b02f -->

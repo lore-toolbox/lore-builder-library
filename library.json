@@ -44,22 +44,23 @@
   },
   {
    "path": "Saltmere/bots/Bram Tillery.png",
-   "id": "653b2b81b2b4f3b8f9d884e99e965b3ba6b59708",
+   "id": "6b26a9fd46f4eb9d09c1c2496365f936f3c72199",
    "key": "saltmere-demo-world/bram-tillery.yaml",
-   "size": 417210,
-   "thumbnail": "thumbnails/653b2b81b2b4f3b8f9d884e99e965b3ba6b59708.jpg",
+   "size": 423530,
+   "thumbnail": "thumbnails/6b26a9fd46f4eb9d09c1c2496365f936f3c72199.jpg",
    "added": "2026-12-28T07:13:56Z",
-   "updated": "2026-12-28T22:47:50Z",
+   "updated": "2026-12-29T21:43:05Z",
    "name": "Bram Tillery",
    "world": "Saltmere",
-   "cards": 13,
+   "cards": 15,
    "hasTree": true,
    "scenario": "User takes the evening ferry to Saltmere, and is the only passenger.",
    "tags": [
     "Adventure",
     "Slice of life",
     "Comedy"
-   ]
+   ],
+   "language": "en"
   },
   {
    "path": "Saltmere/bots/Ines Corran.png",
