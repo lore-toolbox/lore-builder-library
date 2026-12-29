@@ -5,12 +5,12 @@
  "images": [
   {
    "path": "Brackenhold/bots/Hobb Grindle.png",
-   "id": "f6c59cb9103d9a9228983f55f087aa7989d424ec",
+   "id": "429d76c09f0fe768435630a800e1025ec0d23192",
    "key": "brackenhold-demo-world/hobb-grindle.yaml",
-   "size": 508195,
-   "thumbnail": "thumbnails/f6c59cb9103d9a9228983f55f087aa7989d424ec.jpg",
+   "size": 508227,
+   "thumbnail": "thumbnails/429d76c09f0fe768435630a800e1025ec0d23192.jpg",
    "added": "2026-12-28T22:48:32Z",
-   "updated": "2026-12-28T22:48:32Z",
+   "updated": "2026-12-29T21:43:41Z",
    "name": "Hobb Grindle",
    "world": "Brackenhold",
    "cards": 16,
@@ -20,7 +20,8 @@
     "Fantasy",
     "Mystery",
     "Slice of life"
-   ]
+   ],
+   "language": "en"
   },
   {
    "path": "Brackenhold/bots/Sella Quickthorn.png",
