@@ -78,10 +78,10 @@ Tags: 🔍 Mystery, 🕯️ Slow burn
 
 **Scenario:** User comes to the office of the Ferry Guild at closing time, to ask about a parcel that never arrived.
 
-Each bot is one PNG, which holds the character and its cards. Take it with **Download this bot**, not from a picture of this page. If your browser shows the image, save it as it is. Then import it in SillyTavern or in [Lore Builder](https://github.com/vmorsiani/lore-builder).
+Each bot is one PNG, which holds the character and its cards. Take it with **Download this bot**, not from a picture of this page. If your browser shows the image, save it as it is. Then import it in SillyTavern or in [Lore Builder](https://github.com/lore-toolbox/lore-builder).
 
 <!-- /others -->
 
 *Made with [Lore Builder](https://github.com/vmorsiani/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. ae3e9d6ebe805c77 -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 29af8790afd1d012 -->

@@ -21,6 +21,6 @@ Each image is a bot, often with its world. Click one, or the name of its world, 
 </tr>
 </table>
 
-To see them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/vmorsiani/lore-builder), under **Get a world from a link**. It is free: [try it in your browser](https://vmorsiani.github.io/lore-builder/demo/), or [read its guide](https://vmorsiani.github.io/lore-builder/).
+To see them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/lore-toolbox/lore-builder), under **Get a world from a link**. It is free: [try it in your browser](https://lore-toolbox.github.io/lore-builder/demo/), or [read its guide](https://lore-toolbox.github.io/lore-builder/).
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 04a66accdee69301 -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. 2bb46bd2c6063923 -->
