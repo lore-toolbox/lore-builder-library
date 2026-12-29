@@ -76,6 +76,6 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 <!-- /others -->
 
-*Made with [Lore Builder](https://github.com/vmorsiani/lore-builder)*
+*Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. b49520e4456afda6 -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 0da871d8e62d9cac -->
