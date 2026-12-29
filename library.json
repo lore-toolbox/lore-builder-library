@@ -83,15 +83,15 @@
   },
   {
    "path": "Saltmere/bots/Odile Marsh.png",
-   "id": "c8b665b05972940d4f8ac566a3b90349a68f40f3",
+   "id": "451637fa776027eab5ebcb51c12286b86d36bc45",
    "key": "saltmere-demo-world/odile-marsh.yaml",
-   "size": 422839,
-   "thumbnail": "thumbnails/c8b665b05972940d4f8ac566a3b90349a68f40f3.jpg",
+   "size": 429159,
+   "thumbnail": "thumbnails/451637fa776027eab5ebcb51c12286b86d36bc45.jpg",
    "added": "2026-12-27T20:19:33Z",
-   "updated": "2026-12-28T22:48:11Z",
+   "updated": "2026-12-29T21:43:25Z",
    "name": "Odile Marsh",
    "world": "Saltmere",
-   "cards": 13,
+   "cards": 15,
    "hasTree": true,
    "scenario": "User missed the last ferry and knocks at the lighthouse on a foggy evening.",
    "tags": [
@@ -99,6 +99,7 @@
     "Slow burn",
     "Slice of life"
    ],
+   "language": "en",
    "demo": 1
   }
  ],

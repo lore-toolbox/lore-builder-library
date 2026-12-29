@@ -12,7 +12,7 @@ A foggy island town of four hundred people, one ferry away from the mainland. Ol
 
 <!-- get odile-marsh.yaml -->
 
-[**Download this bot**](bots/Odile%20Marsh.png?raw=true) · 13 cards
+[**Download this bot**](bots/Odile%20Marsh.png?raw=true) · 15 cards
 
 <!-- /get -->
 
@@ -21,6 +21,8 @@ She keeps the lighthouse, and trades her spare room for a story she has not hear
 <!-- about odile-marsh.yaml -->
 
 Tags: 🔍 Mystery, 🕯️ Slow burn, ☕ Slice of life
+
+Language: English
 
 **Scenario:** User missed the last ferry and knocks at the lighthouse on a foggy evening.
 
@@ -88,4 +90,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. b98250dc9df3c234 -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 1d4e0b3a47c13af8 -->

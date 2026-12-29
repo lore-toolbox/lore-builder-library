@@ -17,10 +17,10 @@ Each image is a bot, often with its world. Click one, or the name of its world, 
 <tr>
 <td align="center" valign="top" width="180"><a href="Saltmere#bram-tillery"><img src="thumbnails/6b26a9fd46f4eb9d09c1c2496365f936f3c72199.jpg" alt="Bram Tillery" width="160"></a><br><strong>Bram Tillery</strong><br>15 cards<br><sub>🧭 Adventure, ☕ Slice of life, 😄 Comedy</sub></td>
 <td align="center" valign="top" width="180"><a href="Saltmere#ines-corran"><img src="thumbnails/634653042f3bf16cf1a3e6b849599a69ae4472c8.jpg" alt="Ines Corran" width="160"></a><br><strong>Ines Corran</strong><br>15 cards<br><sub>🔍 Mystery, 🕯️ Slow burn</sub></td>
-<td align="center" valign="top" width="180"><a href="Saltmere#odile-marsh"><img src="thumbnails/c8b665b05972940d4f8ac566a3b90349a68f40f3.jpg" alt="Odile Marsh" width="160"></a><br><strong>Odile Marsh</strong><br>13 cards<br><sub>🔍 Mystery, 🕯️ Slow burn, ☕ Slice of life</sub></td>
+<td align="center" valign="top" width="180"><a href="Saltmere#odile-marsh"><img src="thumbnails/451637fa776027eab5ebcb51c12286b86d36bc45.jpg" alt="Odile Marsh" width="160"></a><br><strong>Odile Marsh</strong><br>15 cards<br><sub>🔍 Mystery, 🕯️ Slow burn, ☕ Slice of life</sub></td>
 </tr>
 </table>
 
 To see them all in a grid, paste the address of this repo in [Lore Builder](https://github.com/lore-toolbox/lore-builder), under **Get a world from a link**. It is free: [try it in your browser](https://lore-toolbox.github.io/lore-builder/demo/), or [read its guide](https://lore-toolbox.github.io/lore-builder/).
 
-<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. eb90820aabb1a589 -->
+<!-- Made by Lore Builder from the images of this repo. If you change this file, Lore Builder leaves it as it is. d28006c496936619 -->
