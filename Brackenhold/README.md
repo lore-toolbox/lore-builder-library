@@ -76,10 +76,10 @@ Warm, round mountain where the dragon lies
 
 <!-- others -->
 
-Each bot is one PNG, which holds the character and its cards. Take it with **Download this bot**, not from a picture of this page. If your browser shows the image, save it as it is. Then import it in SillyTavern or in [Lore Builder](https://github.com/lore-toolbox/lore-builder).
+Each bot is one PNG, which holds the character and its cards. Take it with **Download this bot**, not from a picture of this page. If your browser shows the image, save it as it is. Then import it in SillyTavern or in [Lore Builder](https://github.com/lore-toolbox/lore-builder). JanitorAI takes the character from this PNG, but not its cards: add it to the library of Lore Builder, whose download button gives you both.
 
 <!-- /others -->
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 934436b48323b66f -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 6ad3e1723cb2e6f6 -->
