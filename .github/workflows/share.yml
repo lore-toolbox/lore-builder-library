@@ -1,0 +1,58 @@
+# In the repo of the official library, as .github/workflows/share.yml.
+# It writes what is inside a bot that someone proposes, and adds it once its owner, and nobody else, answers "/accept" with its code.
+name: Share
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+permissions: {}
+concurrency:
+  # One change of the library at a time. A new text of an issue replaces the review that runs.
+  group: ${{ github.event_name == 'issues' && format('review-{0}', github.event.issue.number) || 'accept' }}
+  cancel-in-progress: ${{ github.event_name == 'issues' }}
+jobs:
+  review:
+    if: github.event_name == 'issues' && contains(github.event.issue.body, '<!-- lore-builder')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: read, issues: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: lore-toolbox/lore-builder, ref: "0.12", path: tool, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts && node node_modules/typescript/bin/tsc
+        working-directory: tool
+      - run: git clone -q --bare "https://github.com/$GITHUB_REPOSITORY.git" library.git
+      # The texts of a stranger are only read by this script, from a file: never put one in a command here.
+      - run: node tool/scripts/review-issue.mjs library.git
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: review, path: review.txt, if-no-files-found: ignore, retention-days: 30 }
+  accept:
+    if: github.event_name == 'issue_comment' && github.event.comment.user.login == 'vmorsiani' && !github.event.issue.pull_request && startsWith(github.event.comment.body, '/accept ') && contains(github.event.issue.body, '<!-- lore-builder')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write, issues: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: lore-toolbox/lore-builder, ref: "0.12", path: tool, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts && node node_modules/typescript/bin/tsc
+        working-directory: tool
+      - run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git clone -q --bare "https://github.com/$GITHUB_REPOSITORY.git" library.git
+      - id: add
+        run: node tool/scripts/review-issue.mjs library.git
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+      - if: steps.add.outputs.added == 'yes'
+        run: git -C library.git push -q "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD
+        env: { TOKEN: '${{ github.token }}' }
+      - if: steps.add.outputs.added == 'yes'
+        run: node tool/scripts/review-issue.mjs library.git --done
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
