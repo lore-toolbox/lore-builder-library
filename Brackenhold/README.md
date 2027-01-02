@@ -52,13 +52,25 @@ Language: English
 
 <!-- /about -->
 
+## Characters
+
+### Old Cinder
+
+![Old Cinder](images/old-cinder.jpg)
+
+The dragon under the Sleeping Mountain. Her breath keeps the snow off the roofs, and she talks in her sleep, always politely.
+
 ## Locations
 
 ### Market Square
 
+![Market Square](images/market-square.jpg)
+
 Cobbled heart of the town, where everything is for sale but silence
 
 ### The Crooked Kettle
+
+![The Crooked Kettle](images/crooked-kettle.jpg)
 
 Inn that leans to the left, famous for its breakfasts
 
@@ -68,11 +80,21 @@ Forest where the paths move at night
 
 ### Moth Road
 
+![Moth Road](images/moth-road.jpg)
+
 The one path that stays, marked by pale moths
 
 ### Sleeping Mountain
 
 Warm, round mountain where the dragon lies
+
+## Events
+
+### Lantern Night
+
+![Lantern Night](images/lantern-night.jpg)
+
+The great feast of the town, on the first night of autumn. All the windows are lit, nobody speaks above a whisper, and everyone sings a lullaby to the dragon from the walls.
 
 <!-- others -->
 
@@ -82,4 +104,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 6ad3e1723cb2e6f6 -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 9f863e3d9575ed7f -->

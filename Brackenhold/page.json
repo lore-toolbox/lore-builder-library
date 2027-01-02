@@ -5,7 +5,12 @@
  "world": "brackenhold-demo-world",
  "name": "Brackenhold",
  "files": {
+  "images/crooked-kettle.jpg": "987d67b61dee2f0d67fa3dfd3b253a810bf9f0c9",
+  "images/lantern-night.jpg": "c4653ccb0e4a2cf2d2bc54e733ecd8f6baa2c979",
   "images/map-of-brackenhold.jpg": "022370ac5c253cab8b0afc2a4fea12c27b6ccd30",
+  "images/market-square.jpg": "8afed2d9d459a2ce8d590d43d85c12ce91d09ca8",
+  "images/moth-road.jpg": "01dd7d4a74f8f8294c7edf5e12fafccfbbdfa362",
+  "images/old-cinder.jpg": "10ce8bcb2cab36904a36eb372351e6a3ccbc25fa",
   "images/portrait-hobb-grindle.png": "18d50a09ce6898397fcac8c244ba3ba8da01b54e",
   "images/portrait-sella-quickthorn.png": "339e99d2cd9cd056233d9c8bc10e2cecd8180102"
  }
