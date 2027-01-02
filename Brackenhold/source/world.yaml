@@ -1,0 +1,9 @@
+name: Brackenhold
+# Words too common in this world to be used as a key or an exclusion
+generic_keys: [magic, wood, forest, mountain, road, town, lantern]
+# How the cards are stored, used by the tool
+layout: 4
+# The style in the prompts of its images
+image_style: Detailed storybook fantasy illustration, fine ink lines with painted color, warm candlelight and soft misty daylight, mossy greens and earthy browns, cozy and gently magical mood
+# Recognizes this world in the images that share it
+share_id: brackenhold-demo-world

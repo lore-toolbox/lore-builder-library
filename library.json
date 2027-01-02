@@ -109,7 +109,8 @@
   {
    "id": "brackenhold-demo-world",
    "name": "Brackenhold",
-   "path": "Brackenhold"
+   "path": "Brackenhold",
+   "source": true
   },
   {
    "id": "saltmere-demo-world",
