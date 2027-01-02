@@ -114,7 +114,8 @@
   {
    "id": "saltmere-demo-world",
    "name": "Saltmere",
-   "path": "Saltmere"
+   "path": "Saltmere",
+   "source": true
   }
  ]
 }

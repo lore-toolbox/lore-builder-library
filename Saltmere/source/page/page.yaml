@@ -1,0 +1,23 @@
+# What the page of the world shows. World, Page of the world changes it.
+intro: A foggy island town of four hundred people, one ferry away from the mainland. Old stories are told here *as if they happened last week*.
+picture: map-of-saltmere.jpg
+items:
+  - bot: odile-marsh.yaml
+    text: She keeps the lighthouse, and trades her spare room for a story she has not heard before.
+    picture: true
+  - bot: bram-tillery.yaml
+    text: He pilots the only ferry. Cheerful, talkative, and always slightly late.
+    picture: true
+  - card: locations/harbor.md
+  - card: locations/harbor/drowned-bell.md
+    picture: drowned-bell.jpg
+  - card: factions/ferry-guild/ticket-booth.md
+    picture: ticket-booth.jpg
+  - card: locations/cliff-top.md
+    picture: cliff-top.jpg
+  - card: locations/cliff-top/lamp-room.md
+    picture: lamp-room.jpg
+  - card: locations/cliff-top/weather-garden.md
+  - card: events/unknown-boat.md
+    text: One morning, a boat that nobody knows is tied up at the quay. It has no name on its hull and nobody on deck, only a lamp that still burns.
+    picture: unknown-boat.jpg

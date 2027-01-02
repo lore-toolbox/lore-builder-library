@@ -1,0 +1,9 @@
+name: Saltmere
+# Words too common in this world to be used as a key or an exclusion
+generic_keys: [island, sea, storm, boat, light]
+# How the cards are stored, used by the tool
+layout: 4
+# The style in the prompts of its images
+image_style: Detailed painted illustration for a novel, realistic, muted sea colors, soft grey daylight from a stormy sky, warm lamplight, visible brushwork, quiet small-island mood
+# Recognizes this world in the images that share it
+share_id: saltmere-demo-world
