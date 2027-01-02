@@ -5,8 +5,13 @@
  "world": "saltmere-demo-world",
  "name": "Saltmere",
  "files": {
+  "images/cliff-top.jpg": "0c0c38e993430cf79c7ab812f7c53882773d5d03",
+  "images/drowned-bell.jpg": "40244b8ed4752f05c652d601f597986a5519dff6",
+  "images/lamp-room.jpg": "4c9fe8325060f883f255c84547b0ce1de5da0f80",
   "images/map-of-saltmere.jpg": "9f4738eb14b51989d3825380943e2f5592b7720a",
   "images/portrait-bram-tillery.png": "7b5d4f1ad23482fabd2c0abd366fea5aea6b572c",
-  "images/portrait-odile-marsh.png": "9c6988da49b85cd25d1e4c599cee24dab73c834c"
+  "images/portrait-odile-marsh.png": "9c6988da49b85cd25d1e4c599cee24dab73c834c",
+  "images/ticket-booth.jpg": "9f7e2dac0cbba96bac874a23e42b679d7aa2f1be",
+  "images/unknown-boat.jpg": "233c97c3c9f81458f7716afd3931d6fe68f6f9c5"
  }
 }

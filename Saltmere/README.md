@@ -58,15 +58,39 @@ Crescent of wooden quays where the ferry lands
 
 ### The Drowned Bell
 
+![The Drowned Bell](images/drowned-bell.jpg)
+
 Inn built around a ship's bell, known for its eel pie
+
+### Ticket booth
+
+![Ticket booth](images/ticket-booth.jpg)
+
+Painted hut at the end of the quay, open at dawn and at dusk
 
 ### Cliff-top
 
+![Cliff-top](images/cliff-top.jpg)
+
 Windswept plateau around the lighthouse
+
+### Lamp room
+
+![Lamp room](images/lamp-room.jpg)
+
+Glass room at the top of the lighthouse, warm at any hour
 
 ### Weather garden
 
 Walled garden of wind vanes and rain gauges
+
+## Events
+
+### The unknown boat
+
+![The unknown boat](images/unknown-boat.jpg)
+
+One morning, a boat that nobody knows is tied up at the quay. It has no name on its hull and nobody on deck, only a lamp that still burns.
 
 <!-- others -->
 
@@ -90,4 +114,4 @@ Each bot is one PNG, which holds the character and its cards. Take it with **Dow
 
 *Made with [Lore Builder](https://github.com/lore-toolbox/lore-builder)*
 
-<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. dbfb875f702c775c -->
+<!-- Made by Lore Builder from the page of the world. If you change this file, Lore Builder leaves it as it is. 730c40f2a74db98d -->
