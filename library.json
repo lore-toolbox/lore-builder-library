@@ -5,12 +5,12 @@
  "images": [
   {
    "path": "Brackenhold/bots/Hobb Grindle.png",
-   "id": "429d76c09f0fe768435630a800e1025ec0d23192",
+   "id": "d1c899f2e85a50784d2006e96579baecdf630deb",
    "key": "brackenhold-demo-world/hobb-grindle.yaml",
-   "size": 508227,
-   "thumbnail": "thumbnails/429d76c09f0fe768435630a800e1025ec0d23192.jpg",
+   "size": 508543,
+   "thumbnail": "thumbnails/d1c899f2e85a50784d2006e96579baecdf630deb.jpg",
    "added": "2026-12-28T22:48:32Z",
-   "updated": "2026-12-29T21:43:41Z",
+   "updated": "2027-01-02T13:33:46Z",
    "name": "Hobb Grindle",
    "world": "Brackenhold",
    "cards": 16,
